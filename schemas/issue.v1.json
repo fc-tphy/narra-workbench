@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "narra:issue:v1",
+  "title": "Public Issue v1",
+  "type": "object",
+  "required": [
+    "issue_id",
+    "category",
+    "severity",
+    "rule_ids",
+    "source_spans",
+    "reference_spans",
+    "evidence_status",
+    "explanation",
+    "suggested_action",
+    "uncertainty",
+    "affected_entities",
+    "extensions"
+  ],
+  "properties": {
+    "issue_id": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "severity": {
+      "enum": [
+        "must_fix",
+        "review",
+        "optional"
+      ]
+    },
+    "rule_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_spans": {
+      "type": "array"
+    },
+    "reference_spans": {
+      "type": "array"
+    },
+    "evidence_status": {
+      "enum": [
+        "supported",
+        "insufficient",
+        "unjudgeable"
+      ]
+    },
+    "explanation": {
+      "type": "string"
+    },
+    "suggested_action": {
+      "type": "string"
+    },
+    "uncertainty": {
+      "type": "string"
+    },
+    "affected_entities": {
+      "type": "array"
+    },
+    "extensions": {
+      "type": "object"
+    }
+  }
+}

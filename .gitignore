@@ -1,0 +1,27 @@
+.data/
+.cache/
+.backups/
+__pycache__/
+*.pyc
+exports/
+.venv/
+node_modules/
+.DS_Store
+
+# Local credentials, databases and project exports
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.narra.json
+/.codex/
+/.agents/
+/.aws/
+
+# Local reference materials and deployment notes
+/长篇小说创作系统项目构建说明书_v1.0.pdf
+/docs/spec-extracted.txt
+/docs/reference-pages/
+/docs/VALIDATION.md

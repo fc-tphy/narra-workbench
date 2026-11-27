@@ -1,0 +1,3 @@
+# Pure-Python dependencies shipped inside .vendor/; no installation needed to run.
+pypdf==6.21.4
+typing_extensions==4.16.0
